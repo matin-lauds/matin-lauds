@@ -33,7 +33,7 @@ A proposed course remains part of a personal plan. Registration takes place thro
 
 ## The course catalog
 
-The catalog includes 4,553 distinct course codes across the two campuses. The planning materials cover 21 undergraduate majors and concentrations, 20 Wenzhou-Kean minors, and 54 additional Kean minors.
+The catalog includes 4,553 distinct course codes across the two campuses. Students can compare the requirements for their major or concentration with those of a minor at Wenzhou-Kean or Kean.
 
 The same course code may carry different requirements at another campus or for a different entry year. Students can consult the source documents and confirm substitutions with their department.
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="610" height="919" viewBox="0 0 610 919">
-<title>From December 5, 2026 to January 1, 2027, the public GitHub calendar recorded 774 contributions across 17 days. December 20 led with 152 contributions.</title>
+<title>From December 6, 2026 to January 2, 2027, the public GitHub calendar recorded 774 contributions across 17 days. December 20 led with 152 contributions.</title>
 <style>text{font-family:Georgia,"Times New Roman",serif}
 .sans{font-family:Arial,Helvetica,sans-serif}
 @media(prefers-reduced-motion:no-preference){
@@ -15,33 +15,33 @@
 <text x="54" y="345" font-size="33.5" fill="#453f37">December 20 led with</text>
 <text x="54" y="398" font-size="33.5" fill="#453f37">152 contributions.</text></g>
 <text x="54" y="530" font-size="46" fill="#302b25">774 contributions</text>
-<text x="54" y="588" font-size="23" fill="#6c6254" text-anchor="start" class="sans" letter-spacing="2.8">05 DEC 2026 – 01 JAN 2027</text>
-<g transform="translate(62.964 763)"><title>2026-12-05 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0s,-0.42s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">5</text></g>
-<g transform="translate(80.893 763)"><title>2026-12-06 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.031s,-0.216s"/></g>
-<g transform="translate(98.821 763)"><title>2026-12-07 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.062s,-0.013s"/></g>
-<g transform="translate(116.75 763)"><title>2026-12-08 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.093s,0.191s"/></g>
-<g transform="translate(134.679 763)"><title>2026-12-09 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.124s,0.395s"/></g>
-<g transform="translate(152.607 763)"><title>2026-12-10 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.155s,0.599s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">10</text></g>
-<g transform="translate(170.536 763)"><title>2026-12-11 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.186s,0.802s"/></g>
-<g transform="translate(188.464 763)"><title>2026-12-12 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.217s,1.006s"/></g>
-<g transform="translate(206.393 763)"><title>2026-12-13 · 39 contributions</title><rect x="-5.289" y="-33.355" width="10.578" height="33.355" fill="#736b60" class="bar" style="animation-delay:0.248s,1.21s"/></g>
-<g transform="translate(224.321 763)"><title>2026-12-14 · 57 contributions</title><rect x="-5.289" y="-48.75" width="10.578" height="48.75" fill="#736b60" class="bar" style="animation-delay:0.279s,1.413s"/></g>
-<g transform="translate(242.25 763)"><title>2026-12-15 · 3 contributions</title><rect x="-5.289" y="-3.5" width="10.578" height="3.5" fill="#736b60" class="bar" style="animation-delay:0.31s,1.617s"/></g>
-<g transform="translate(260.179 763)"><title>2026-12-16 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.341s,1.821s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">16</text></g>
-<g transform="translate(278.107 763)"><title>2026-12-17 · 17 contributions</title><rect x="-5.289" y="-14.539" width="10.578" height="14.539" fill="#736b60" class="bar" style="animation-delay:0.372s,2.024s"/></g>
-<g transform="translate(296.036 763)"><title>2026-12-18 · 66 contributions</title><rect x="-5.289" y="-56.447" width="10.578" height="56.447" fill="#736b60" class="bar" style="animation-delay:0.403s,2.228s"/></g>
-<g transform="translate(313.964 763)"><title>2026-12-19 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.434s,2.432s"/></g>
-<g transform="translate(331.893 763)"><title>2026-12-20 · 152 contributions</title><rect x="-5.289" y="-130" width="10.578" height="130" fill="#bf6244" class="bar" style="animation-delay:0.465s,2.636s"/></g>
-<g transform="translate(349.821 763)"><title>2026-12-21 · 55 contributions</title><rect x="-5.289" y="-47.039" width="10.578" height="47.039" fill="#736b60" class="bar" style="animation-delay:0.496s,2.839s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">21</text></g>
-<g transform="translate(367.75 763)"><title>2026-12-22 · 28 contributions</title><rect x="-5.289" y="-23.947" width="10.578" height="23.947" fill="#736b60" class="bar" style="animation-delay:0.527s,3.043s"/></g>
-<g transform="translate(385.679 763)"><title>2026-12-23 · 41 contributions</title><rect x="-5.289" y="-35.066" width="10.578" height="35.066" fill="#736b60" class="bar" style="animation-delay:0.558s,3.247s"/></g>
-<g transform="translate(403.607 763)"><title>2026-12-24 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.589s,3.45s"/></g>
-<g transform="translate(421.536 763)"><title>2026-12-25 · 53 contributions</title><rect x="-5.289" y="-45.329" width="10.578" height="45.329" fill="#736b60" class="bar" style="animation-delay:0.62s,3.654s"/></g>
-<g transform="translate(439.464 763)"><title>2026-12-26 · 22 contributions</title><rect x="-5.289" y="-18.816" width="10.578" height="18.816" fill="#736b60" class="bar" style="animation-delay:0.651s,3.858s"/></g>
-<g transform="translate(457.393 763)"><title>2026-12-27 · 25 contributions</title><rect x="-5.289" y="-21.382" width="10.578" height="21.382" fill="#736b60" class="bar" style="animation-delay:0.682s,4.061s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">27</text></g>
-<g transform="translate(475.321 763)"><title>2026-12-28 · 57 contributions</title><rect x="-5.289" y="-48.75" width="10.578" height="48.75" fill="#736b60" class="bar" style="animation-delay:0.713s,4.265s"/></g>
-<g transform="translate(493.25 763)"><title>2026-12-29 · 28 contributions</title><rect x="-5.289" y="-23.947" width="10.578" height="23.947" fill="#736b60" class="bar" style="animation-delay:0.744s,4.469s"/></g>
-<g transform="translate(511.179 763)"><title>2026-12-30 · 36 contributions</title><rect x="-5.289" y="-30.789" width="10.578" height="30.789" fill="#736b60" class="bar" style="animation-delay:0.775s,4.673s"/></g>
-<g transform="translate(529.107 763)"><title>2026-12-31 · 35 contributions</title><rect x="-5.289" y="-29.934" width="10.578" height="29.934" fill="#736b60" class="bar" style="animation-delay:0.806s,4.876s"/></g>
-<g transform="translate(547.036 763)"><title>2027-01-01 · 60 contributions</title><rect x="-5.289" y="-51.316" width="10.578" height="51.316" fill="#736b60" class="bar" style="animation-delay:0.837s,5.08s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">1</text></g>
+<text x="54" y="588" font-size="23" fill="#6c6254" text-anchor="start" class="sans" letter-spacing="2.8">06 DEC 2026 – 02 JAN 2027</text>
+<g transform="translate(62.964 763)"><title>2026-12-06 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0s,-0.42s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">6</text></g>
+<g transform="translate(80.893 763)"><title>2026-12-07 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.031s,-0.216s"/></g>
+<g transform="translate(98.821 763)"><title>2026-12-08 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.062s,-0.013s"/></g>
+<g transform="translate(116.75 763)"><title>2026-12-09 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.093s,0.191s"/></g>
+<g transform="translate(134.679 763)"><title>2026-12-10 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.124s,0.395s"/></g>
+<g transform="translate(152.607 763)"><title>2026-12-11 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.155s,0.599s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">11</text></g>
+<g transform="translate(170.536 763)"><title>2026-12-12 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.186s,0.802s"/></g>
+<g transform="translate(188.464 763)"><title>2026-12-13 · 39 contributions</title><rect x="-5.289" y="-33.355" width="10.578" height="33.355" fill="#736b60" class="bar" style="animation-delay:0.217s,1.006s"/></g>
+<g transform="translate(206.393 763)"><title>2026-12-14 · 57 contributions</title><rect x="-5.289" y="-48.75" width="10.578" height="48.75" fill="#736b60" class="bar" style="animation-delay:0.248s,1.21s"/></g>
+<g transform="translate(224.321 763)"><title>2026-12-15 · 3 contributions</title><rect x="-5.289" y="-3.5" width="10.578" height="3.5" fill="#736b60" class="bar" style="animation-delay:0.279s,1.413s"/></g>
+<g transform="translate(242.25 763)"><title>2026-12-16 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.31s,1.617s"/></g>
+<g transform="translate(260.179 763)"><title>2026-12-17 · 17 contributions</title><rect x="-5.289" y="-14.539" width="10.578" height="14.539" fill="#736b60" class="bar" style="animation-delay:0.341s,1.821s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">17</text></g>
+<g transform="translate(278.107 763)"><title>2026-12-18 · 66 contributions</title><rect x="-5.289" y="-56.447" width="10.578" height="56.447" fill="#736b60" class="bar" style="animation-delay:0.372s,2.024s"/></g>
+<g transform="translate(296.036 763)"><title>2026-12-19 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.403s,2.228s"/></g>
+<g transform="translate(313.964 763)"><title>2026-12-20 · 152 contributions</title><rect x="-5.289" y="-130" width="10.578" height="130" fill="#bf6244" class="bar" style="animation-delay:0.434s,2.432s"/></g>
+<g transform="translate(331.893 763)"><title>2026-12-21 · 55 contributions</title><rect x="-5.289" y="-47.039" width="10.578" height="47.039" fill="#736b60" class="bar" style="animation-delay:0.465s,2.636s"/></g>
+<g transform="translate(349.821 763)"><title>2026-12-22 · 28 contributions</title><rect x="-5.289" y="-23.947" width="10.578" height="23.947" fill="#736b60" class="bar" style="animation-delay:0.496s,2.839s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">22</text></g>
+<g transform="translate(367.75 763)"><title>2026-12-23 · 41 contributions</title><rect x="-5.289" y="-35.066" width="10.578" height="35.066" fill="#736b60" class="bar" style="animation-delay:0.527s,3.043s"/></g>
+<g transform="translate(385.679 763)"><title>2026-12-24 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.558s,3.247s"/></g>
+<g transform="translate(403.607 763)"><title>2026-12-25 · 53 contributions</title><rect x="-5.289" y="-45.329" width="10.578" height="45.329" fill="#736b60" class="bar" style="animation-delay:0.589s,3.45s"/></g>
+<g transform="translate(421.536 763)"><title>2026-12-26 · 22 contributions</title><rect x="-5.289" y="-18.816" width="10.578" height="18.816" fill="#736b60" class="bar" style="animation-delay:0.62s,3.654s"/></g>
+<g transform="translate(439.464 763)"><title>2026-12-27 · 25 contributions</title><rect x="-5.289" y="-21.382" width="10.578" height="21.382" fill="#736b60" class="bar" style="animation-delay:0.651s,3.858s"/></g>
+<g transform="translate(457.393 763)"><title>2026-12-28 · 57 contributions</title><rect x="-5.289" y="-48.75" width="10.578" height="48.75" fill="#736b60" class="bar" style="animation-delay:0.682s,4.061s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">28</text></g>
+<g transform="translate(475.321 763)"><title>2026-12-29 · 28 contributions</title><rect x="-5.289" y="-23.947" width="10.578" height="23.947" fill="#736b60" class="bar" style="animation-delay:0.713s,4.265s"/></g>
+<g transform="translate(493.25 763)"><title>2026-12-30 · 36 contributions</title><rect x="-5.289" y="-30.789" width="10.578" height="30.789" fill="#736b60" class="bar" style="animation-delay:0.744s,4.469s"/></g>
+<g transform="translate(511.179 763)"><title>2026-12-31 · 35 contributions</title><rect x="-5.289" y="-29.934" width="10.578" height="29.934" fill="#736b60" class="bar" style="animation-delay:0.775s,4.673s"/></g>
+<g transform="translate(529.107 763)"><title>2027-01-01 · 60 contributions</title><rect x="-5.289" y="-51.316" width="10.578" height="51.316" fill="#736b60" class="bar" style="animation-delay:0.806s,4.876s"/></g>
+<g transform="translate(547.036 763)"><title>2027-01-02 · 0 contributions</title><rect x="-5.289" y="-2.3" width="10.578" height="2.3" fill="#cfc8bb" class="bar" style="animation-delay:0.837s,5.08s"/><text x="0" y="50" font-size="27" fill="#453f37" text-anchor="middle">2</text></g>
 </svg>
